@@ -1,0 +1,6 @@
+{
+  "name": "Friendly Task Tracker",
+  "description": "Plan your day. Track your progress. Get things done.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
